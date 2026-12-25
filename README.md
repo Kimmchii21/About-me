@@ -1,11 +1,11 @@
 # Hi there, I’m Kimhai 👋
 
-I’m a student from Cambodia 🇰🇭 with an interest in both technology and languages.
+I’m a Computer Science and English student from Cambodia 🇰🇭 with an interest in both technology and languages.
 
 ## 🎓 Education
 
-- 💻 **Cambodia Academy of Digital Technology (CADT)**, current student
-- 🌏 **Institute of Foreign Languages (IFL)**, current student
+- 💻 **Cambodia Academy of Digital Technology (CADT)**, studying Computer Science
+- 🌏 **Institute of Foreign Languages (IFL)**, Department of English
 - 🏫 **Sovannaphumi School**, former student
 
 ## 🚀 About Me
