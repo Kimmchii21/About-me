@@ -12,7 +12,7 @@ I’m a Computer Science and English student from Cambodia 🇰🇭 with an inte
 
 - 💬 I’m good at communication and enjoy sharing ideas clearly with others
 - 🤝 I work well in a team and like helping my teammates reach our goals
-- 🌱 I’m currently learning **[e.g. Python, web development, networking]**
+- 🌱 I’m currently learning **Code in C**
 - 🗣️ I speak **Khmer** and **[other languages]**
 - 🎯 My goal is to **[your goal]**
 - 📚 I’m open to working on student projects and learning with others
