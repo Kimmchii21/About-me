@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi there, I’m [Kimhai] 👋
 
-<!--
-**Kimmchii21/Kimmchii21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a student from Cambodia 🇰🇭 with an interest in both technology and languages.
 
-Here are some ideas to get you started:
+## 🎓 Education
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 **Cambodia Academy of Digital Technology (CADT)**, current student
+- 🌏 **Institute of Foreign Languages (IFL)**, current student
+- 🏫 **Sovannaphumi School**, former student
+
+## 🚀 About Me
+
+- 🌱 I’m currently learning **[e.g. Python, web development, networking]**
+- 🗣️ I speak **Khmer** and **[other languages]**
+- 🎯 My goal is to **[your goal]**
+- 🤝 I’m open to working on student projects and learning with others
+
+## 🛠️ Skills
+
+`[Skill 1]` `[Skill 2]` `[Skill 3]`
+
+## 📫 Contact Me
+
+- Email: [your.email@example.com]
+- LinkedIn: [your profile link]
+
+⭐ Thanks for visiting my profile!
