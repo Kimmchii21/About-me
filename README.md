@@ -1,4 +1,4 @@
-# Hi there, I’m [Kimhai] 👋
+# Hi there, I’m Kimhai 👋
 
 I’m a student from Cambodia 🇰🇭 with an interest in both technology and languages.
 
@@ -10,18 +10,20 @@ I’m a student from Cambodia 🇰🇭 with an interest in both technology and l
 
 ## 🚀 About Me
 
+- 💬 I’m good at communication and enjoy sharing ideas clearly with others
+- 🤝 I work well in a team and like helping my teammates reach our goals
 - 🌱 I’m currently learning **[e.g. Python, web development, networking]**
 - 🗣️ I speak **Khmer** and **[other languages]**
 - 🎯 My goal is to **[your goal]**
-- 🤝 I’m open to working on student projects and learning with others
+- 📚 I’m open to working on student projects and learning with others
 
 ## 🛠️ Skills
 
-`[Skill 1]` `[Skill 2]` `[Skill 3]`
+`Communication` `Teamwork`
 
 ## 📫 Contact Me
 
-- Email: [your.email@example.com]
-- LinkedIn: [your profile link]
+- Email: kimhaitheng@gmail.com
+- LinkedIn: [www.linkedin.com/in/theng-kimhai-986982347](https://www.linkedin.com/in/theng-kimhai-986982347)
 
 ⭐ Thanks for visiting my profile!
